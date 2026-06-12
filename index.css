@@ -128,3 +128,417 @@ header{
 
   실습 + 쉬는 편하게 가지시면 됩니다. 
  */
+
+/* ====== 메인 배너 ====== */
+.메인배너 {
+  min-height: calc(100vh - 120px);
+  background: #ECE8DF;
+  display: flex;
+  align-items: center;
+  padding: 80px 48px;
+  position: relative;
+  overflow: hidden;
+}
+
+.배너-내부 {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 48px;
+  align-items: center;
+}
+
+/* 왼쪽 텍스트 */
+.배너-텍스트 {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.배너-아이레이블 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.4em;
+  color: #8C8476;
+  font-weight: 500;
+  display: block;
+}
+
+.배너-제목 {
+  font-size: 56px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #2D2A26;
+  margin-top: 12px;
+}
+
+.배너-제목 em {
+  font-style: italic;
+  font-weight: 300;
+  color: #3E4A3E;
+}
+
+.배너-설명 {
+  font-size: 15px;
+  color: #6E675F;
+  font-weight: 300;
+  line-height: 1.8;
+  max-width: 420px;
+}
+
+.배너-버튼들 {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-top: 8px;
+}
+
+.배너-버튼-메인 {
+  padding: 16px 32px;
+  background: #3E4A3E;
+  color: #F5F2EB;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  transition: background 0.2s;
+}
+
+.배너-버튼-메인:hover { background: #2C352C; }
+
+.배너-버튼-서브 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #3E4A3E;
+  transition: opacity 0.2s;
+}
+
+.배너-버튼-서브:hover { opacity: 0.7; }
+.배너-버튼-서브:hover i { transform: translateX(4px); }
+.배너-버튼-서브 i { transition: transform 0.2s; }
+
+/* 오른쪽 비주얼 */
+.배너-비주얼 {
+  display: grid;
+  grid-template-columns: 8fr 4fr;
+  gap: 24px;
+  align-items: center;
+}
+
+/* 큰 박스 */
+.배너-메인박스 {
+  background: #DCD8CD;
+  aspect-ratio: 3 / 4;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.배너-메인박스-배경 {
+  position: absolute;
+  inset: 0;
+  background: #E0DDD2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8A857B;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-align: center;
+  padding: 16px;
+}
+
+.배너-메인박스-오버레이 {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.3), transparent);
+  opacity: 0.6;
+}
+
+.배너-메인박스-캡션 {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  z-index: 2;
+  color: #fff;
+}
+
+.배너-메인박스-캡션 span {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.8;
+  margin-bottom: 4px;
+}
+
+.배너-메인박스-캡션 h4 {
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 300;
+}
+
+/* 작은 박스 */
+.배너-사이드 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-bottom: 32px;
+  align-self: flex-end;
+}
+
+.배너-작은박스 {
+  background: #DFDDD4;
+  aspect-ratio: 1 / 1;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.배너-작은박스-배경 {
+  position: absolute;
+  inset: 0;
+  background: #E5E3DB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #908C82;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-align: center;
+  padding: 16px;
+}
+
+.배너-사이드-설명 h5 {
+  font-size: 11px;
+  font-weight: 600;
+  color: #2D2A26;
+  margin-bottom: 4px;
+}
+
+.배너-사이드-설명 p {
+  font-size: 11px;
+  color: #8C8476;
+}
+
+
+
+
+
+/* ====== 아카이브 구독 ====== */
+.아카이브구독 {
+  padding: 96px 0;
+  background: #F5F2EB;
+  border-top: 1px solid rgba(227, 222, 195, 0.4);
+}
+
+.구독-내부 {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.저널포스터 {
+  background: #D4D0C5;
+  aspect-ratio: 4 / 3;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.저널포스터-배경 {
+  position: absolute;
+  inset: 0;
+  background: #D9D5CA;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8C8476;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.저널포스터-오버레이 {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.저널포스터-캡션 {
+  position: absolute;
+  bottom: 32px;
+  left: 32px;
+  z-index: 2;
+  color: #fff;
+}
+
+.저널포스터-캡션 span {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  opacity: 0.8;
+  margin-bottom: 8px;
+}
+
+.저널포스터-캡션 h3 {
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 300;
+  line-height: 1.3;
+}
+
+.구독-콘텐츠 {
+  padding-left: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.섹션-레이블 {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: #8C8476;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.구독-제목 {
+  font-size: 32px;
+  font-weight: 300;
+  color: #2D2A26;
+  margin-bottom: 12px;
+}
+
+.구독-설명 {
+  font-size: 13px;
+  color: #6E675F;
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+.구독-폼 { display: flex; flex-direction: column; gap: 12px; }
+
+.구독-입력행 { display: flex; gap: 8px; }
+
+.구독-입력창 {
+  flex: 1;
+  padding: 14px 20px;
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.7);
+  border: none;
+  outline: none;
+  color: #2D2A26;
+  font-family: inherit;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.구독-입력창:focus {
+  background: #fff;
+  box-shadow: 0 0 0 1px #3E4A3E;
+}
+
+.구독-입력창::placeholder { color: #9C9488; }
+
+.구독-버튼 {
+  padding: 14px 32px;
+  background: #3E4A3E;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+
+.구독-버튼:hover { background: #2C352C; }
+
+.구독-완료메시지 {
+  font-size: 11px;
+  color: #3E4A3E;
+  font-weight: 500;
+}
+
+.hidden { display: none !important; }
+
+/* ====== 푸터 ====== */
+.회사소개 {
+  background: #2D2A26;
+  color: #A69F94;
+  padding: 80px 48px;
+  font-size: 12px;
+  border-top: 1px solid rgba(227, 222, 195, 0.1);
+}
+
+.푸터-내부 {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 48px;
+}
+
+.푸터-로고 {
+  display: block;
+  font-size: 20px;
+  font-weight: 300;
+  letter-spacing: 0.3em;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.푸터-열 p {
+  line-height: 1.8;
+  font-weight: 300;
+  margin-bottom: 8px;
+}
+
+.푸터-카피 { font-size: 10px; color: #7C756B; }
+
+.푸터-열 h4 {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+}
+
+.푸터-열 ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.푸터-열 ul a {
+  font-weight: 300;
+  color: #A69F94;
+  text-decoration: none;
+  display: block;
+  transition: color 0.2s;
+}
+
+.푸터-열 ul a:hover { color: #fff; }
+
+.푸터-주소 { color: #8A8378; }
